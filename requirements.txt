@@ -1,0 +1,4 @@
+psutil
+pycaw
+pystray
+pillow
